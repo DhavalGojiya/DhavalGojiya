@@ -48,13 +48,13 @@
 
 ### 🤝 Open source
 
-**<!-- count:total -->109<!-- /count --> merged PRs** across <!-- count:projects -->22<!-- /count --> upstream projects · **[<!-- count:reviews -->59<!-- /count --> code reviews](https://github.com/search?q=reviewed-by%3ADhavalGojiya+-author%3ADhavalGojiya+is%3Apr&type=pullrequests)** of other contributors' PRs · **[<!-- count:issues -->40<!-- /count --> issues](https://github.com/search?q=author%3ADhavalGojiya+is%3Aissue+-user%3ADhavalGojiya&type=issues)** reported upstream
+**<!-- count:total -->110<!-- /count --> merged PRs** across <!-- count:projects -->22<!-- /count --> upstream projects · **[<!-- count:reviews -->62<!-- /count --> code reviews](https://github.com/search?q=reviewed-by%3ADhavalGojiya+-author%3ADhavalGojiya+is%3Apr&type=pullrequests)** of other contributors' PRs · **[<!-- count:issues -->41<!-- /count --> issues](https://github.com/search?q=author%3ADhavalGojiya+is%3Aissue+-user%3ADhavalGojiya&type=issues)** reported upstream
 
 Some highlights:
 
 | Project | Merged PRs | Highlights |
 | --- | :---: | --- |
-| [django-haystack/pysolr](https://github.com/django-haystack/pysolr) | <!-- count:django-haystack/pysolr -->40<!-- /count --> | [Solr 9](https://github.com/django-haystack/pysolr/pull/530) and [Solr 10](https://github.com/django-haystack/pysolr/pull/553) support · [move to uv](https://github.com/django-haystack/pysolr/pull/525) · [Hatchling build backend](https://github.com/django-haystack/pysolr/pull/528) · [pytest test suite](https://github.com/django-haystack/pysolr/pull/546) · [Python 3.15 and 3.15t](https://github.com/django-haystack/pysolr/pull/596) |
+| [django-haystack/pysolr](https://github.com/django-haystack/pysolr) | <!-- count:django-haystack/pysolr -->41<!-- /count --> | [Solr 9](https://github.com/django-haystack/pysolr/pull/530) and [Solr 10](https://github.com/django-haystack/pysolr/pull/553) support · [move to uv](https://github.com/django-haystack/pysolr/pull/525) · [Hatchling build backend](https://github.com/django-haystack/pysolr/pull/528) · [pytest test suite](https://github.com/django-haystack/pysolr/pull/546) · [Python 3.15 and 3.15t](https://github.com/django-haystack/pysolr/pull/596) |
 | [django-commons/django-tasks-scheduler](https://github.com/django-commons/django-tasks-scheduler) | <!-- count:django-commons/django-tasks-scheduler -->17<!-- /count --> | [Python 3.14 annotation fix](https://github.com/django-commons/django-tasks-scheduler/pull/309) · [faster, more secure CI](https://github.com/django-commons/django-tasks-scheduler/pull/355) · [uv.lock freshness check](https://github.com/django-commons/django-tasks-scheduler/pull/300) |
 | [django-commons/drf-haystack](https://github.com/django-commons/drf-haystack) | <!-- count:django-commons/drf-haystack -->11<!-- /count --> | [CI test pipeline with Elasticsearch 7](https://github.com/django-commons/drf-haystack/pull/291) · [uv_build build backend](https://github.com/django-commons/drf-haystack/pull/300) · [drop EOL DRF versions](https://github.com/django-commons/drf-haystack/pull/310) |
 | [meilisearch/meilisearch-python](https://github.com/meilisearch/meilisearch-python) | <!-- count:meilisearch/meilisearch-python -->9<!-- /count --> | [move to uv](https://github.com/meilisearch/meilisearch-python/pull/1231) · [Ruff for linting and formatting](https://github.com/meilisearch/meilisearch-python/pull/1246) · [zizmor CI security fixes](https://github.com/meilisearch/meilisearch-python/pull/1242) |
@@ -66,11 +66,11 @@ Also contributed to [apache/solr](https://github.com/apache/solr), [apache/solr-
 
 <!-- recent-prs:start -->
 
+- [Configure Dependabot for weekly pre-commit hook updates](https://github.com/django-haystack/pysolr/pull/621) in [django-haystack/pysolr](https://github.com/django-haystack/pysolr) · Nov 23, 2026
 - [chore(lint): remove default ruff lint configuration from pyproject.toml](https://github.com/davidlatwe/montydb/pull/127) in [davidlatwe/montydb](https://github.com/davidlatwe/montydb) · Nov 8, 2026
 - [feat: Replace pre-commit with prek in dev dependencies and docs](https://github.com/django-haystack/pysolr/pull/607) in [django-haystack/pysolr](https://github.com/django-haystack/pysolr) · Oct 28, 2026
 - [fix #2086: don't crash workers on unused database aliases](https://github.com/django-haystack/django-haystack/pull/2087) in [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) · Oct 27, 2026
 - [build: replace setuptools with hatchling](https://github.com/django-haystack/django-haystack/pull/2079) in [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) · Oct 27, 2026
-- [chore: support Django 6.1 and require Django 5.2 or later](https://github.com/django-commons/django-tasks-scheduler/pull/434) in [django-commons/django-tasks-scheduler](https://github.com/django-commons/django-tasks-scheduler) · Oct 26, 2026
 
 <!-- recent-prs:end -->
 
