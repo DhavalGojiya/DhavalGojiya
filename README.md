@@ -48,7 +48,7 @@
 
 ### 🤝 Open source
 
-**<!-- count:total -->110<!-- /count --> merged PRs** across <!-- count:projects -->22<!-- /count --> upstream projects · **[<!-- count:reviews -->62<!-- /count --> code reviews](https://github.com/search?q=reviewed-by%3ADhavalGojiya+-author%3ADhavalGojiya+is%3Apr&type=pullrequests)** of other contributors' PRs · **[<!-- count:issues -->41<!-- /count --> issues](https://github.com/search?q=author%3ADhavalGojiya+is%3Aissue+-user%3ADhavalGojiya&type=issues)** reported upstream
+**<!-- count:total -->111<!-- /count --> merged PRs** across <!-- count:projects -->22<!-- /count --> upstream projects · **[<!-- count:reviews -->66<!-- /count --> code reviews](https://github.com/search?q=reviewed-by%3ADhavalGojiya+-author%3ADhavalGojiya+is%3Apr&type=pullrequests)** of other contributors' PRs · **[<!-- count:issues -->41<!-- /count --> issues](https://github.com/search?q=author%3ADhavalGojiya+is%3Aissue+-user%3ADhavalGojiya&type=issues)** reported upstream
 
 Some highlights:
 
@@ -58,7 +58,7 @@ Some highlights:
 | [django-commons/django-tasks-scheduler](https://github.com/django-commons/django-tasks-scheduler) | <!-- count:django-commons/django-tasks-scheduler -->17<!-- /count --> | [Python 3.14 annotation fix](https://github.com/django-commons/django-tasks-scheduler/pull/309) · [faster, more secure CI](https://github.com/django-commons/django-tasks-scheduler/pull/355) · [uv.lock freshness check](https://github.com/django-commons/django-tasks-scheduler/pull/300) |
 | [django-commons/drf-haystack](https://github.com/django-commons/drf-haystack) | <!-- count:django-commons/drf-haystack -->11<!-- /count --> | [CI test pipeline with Elasticsearch 7](https://github.com/django-commons/drf-haystack/pull/291) · [uv_build build backend](https://github.com/django-commons/drf-haystack/pull/300) · [drop EOL DRF versions](https://github.com/django-commons/drf-haystack/pull/310) |
 | [meilisearch/meilisearch-python](https://github.com/meilisearch/meilisearch-python) | <!-- count:meilisearch/meilisearch-python -->9<!-- /count --> | [move to uv](https://github.com/meilisearch/meilisearch-python/pull/1231) · [Ruff for linting and formatting](https://github.com/meilisearch/meilisearch-python/pull/1246) · [zizmor CI security fixes](https://github.com/meilisearch/meilisearch-python/pull/1242) |
-| [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) | <!-- count:django-haystack/django-haystack -->8<!-- /count --> | [Django 6.1 support](https://github.com/django-haystack/django-haystack/pull/2071) · [Docker-based Solr and Elasticsearch tests](https://github.com/django-haystack/django-haystack/pull/2073) · [Solr core reload URL fix](https://github.com/django-haystack/django-haystack/pull/1968) |
+| [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) | <!-- count:django-haystack/django-haystack -->9<!-- /count --> | [Django 6.1 support](https://github.com/django-haystack/django-haystack/pull/2071) · [Docker-based Solr and Elasticsearch tests](https://github.com/django-haystack/django-haystack/pull/2073) · [Solr core reload URL fix](https://github.com/django-haystack/django-haystack/pull/1968) |
 
 Also contributed to [apache/solr](https://github.com/apache/solr), [apache/solr-docker](https://github.com/apache/solr-docker), [microsoft/typeagent-py](https://github.com/microsoft/typeagent-py), [rq/rq](https://github.com/rq/rq), [rq/django-rq](https://github.com/rq/django-rq), [cunla/fakeredis-py](https://github.com/cunla/fakeredis-py) and [django-commons/django-prometheus](https://github.com/django-commons/django-prometheus).
 
@@ -66,11 +66,11 @@ Also contributed to [apache/solr](https://github.com/apache/solr), [apache/solr-
 
 <!-- recent-prs:start -->
 
+- [ci: update pre-commit hooks via Dependabot instead of pre-commit.ci](https://github.com/django-haystack/django-haystack/pull/2093) in [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) · Nov 30, 2026
 - [Configure Dependabot for weekly pre-commit hook updates](https://github.com/django-haystack/pysolr/pull/621) in [django-haystack/pysolr](https://github.com/django-haystack/pysolr) · Nov 23, 2026
 - [chore(lint): remove default ruff lint configuration from pyproject.toml](https://github.com/davidlatwe/montydb/pull/127) in [davidlatwe/montydb](https://github.com/davidlatwe/montydb) · Nov 8, 2026
 - [feat: Replace pre-commit with prek in dev dependencies and docs](https://github.com/django-haystack/pysolr/pull/607) in [django-haystack/pysolr](https://github.com/django-haystack/pysolr) · Oct 28, 2026
 - [fix #2086: don't crash workers on unused database aliases](https://github.com/django-haystack/django-haystack/pull/2087) in [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) · Oct 27, 2026
-- [build: replace setuptools with hatchling](https://github.com/django-haystack/django-haystack/pull/2079) in [django-haystack/django-haystack](https://github.com/django-haystack/django-haystack) · Oct 27, 2026
 
 <!-- recent-prs:end -->
 
