@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software Engineer and Open Source Contributor</b><br/>
-  Python, Django and the search stack around them<br/>
+  Python, Django, FastAPI and AI, with a love for open source<br/>
   📍 Dwarka, Gujarat, India
 </p>
 
@@ -19,7 +19,7 @@
 
 - 🔎 Most of my open source time goes into the **Python search ecosystem**: [pysolr](https://github.com/django-haystack/pysolr), [django-haystack](https://github.com/django-haystack/django-haystack), [drf-haystack](https://github.com/django-commons/drf-haystack), [meilisearch-python](https://github.com/meilisearch/meilisearch-python) and [Apache Solr](https://github.com/apache/solr) itself.
 - 🧰 I enjoy the work that keeps libraries healthy: support for new Python, Django and Solr releases, migrations to `uv` and `pytest`, and hardening CI pipelines against supply chain attacks.
-- 🏛️ Member of [Django Commons](https://github.com/django-commons).
+- 🏛️ Member of [Django Commons](https://github.com/django-commons), where I contribute to [drf-haystack](https://github.com/django-commons/drf-haystack), [django-tasks-scheduler](https://github.com/django-commons/django-tasks-scheduler) and [django-prometheus](https://github.com/django-commons/django-prometheus).
 - 🌾 Away from the keyboard, I'm a farmer.
 
 ---
@@ -41,8 +41,8 @@
   </a>
 </p>
 
-- **[setup-solr-action](https://github.com/DhavalGojiya/setup-solr-action)**: a GitHub Action that starts Apache Solr in CI, creates a core and configures custom configsets. Available on the [GitHub Marketplace](https://github.com/marketplace/actions/setup-apache-solr).
-- **[skills](https://github.com/DhavalGojiya/skills)**: [Agent Skills](https://agentskills.io) on how Solr, Django, PostgreSQL, pre-commit, Vue, Vite, Cloudflare and other tools actually behave, each verified against specific versions and their source. Install them as Claude Code plugins, or read any reference as a standalone article.
+- **[setup-solr-action](https://github.com/DhavalGojiya/setup-solr-action)**: a GitHub Action that starts Apache Solr in CI with a core and custom configsets, on the [GitHub Marketplace](https://github.com/marketplace/actions/setup-apache-solr).
+- **[skills](https://github.com/DhavalGojiya/skills)**: [Agent Skills](https://agentskills.io) on how Solr, Django, PostgreSQL and other tools behave, verified against specific versions and their source.
 
 ---
 
@@ -50,7 +50,7 @@
 
 **<!-- count:total -->111<!-- /count --> merged PRs** across <!-- count:projects -->22<!-- /count --> upstream projects · **[<!-- count:reviews -->66<!-- /count --> code reviews](https://github.com/search?q=reviewed-by%3ADhavalGojiya+-author%3ADhavalGojiya+is%3Apr&type=pullrequests)** of other contributors' PRs · **[<!-- count:issues -->41<!-- /count --> issues](https://github.com/search?q=author%3ADhavalGojiya+is%3Aissue+-user%3ADhavalGojiya&type=issues)** reported upstream
 
-Some highlights:
+Where most of my merged PRs landed:
 
 | Project | Merged PRs | Highlights |
 | --- | :---: | --- |
